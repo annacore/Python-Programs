@@ -1,0 +1,9 @@
+n = int(input("Enter number of terms: "))
+i = 1
+fact = 1
+sum = 0
+while i <= n:
+    fact = fact * i
+    sum = sum + fact
+    i = i + 1
+print("Sum =", sum)
